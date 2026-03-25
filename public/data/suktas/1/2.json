@@ -1,0 +1,63 @@
+{
+  "mandala": 1,
+  "sukta": 2,
+  "deity": "Vāyu, Indra-Vāyu, Mitra-Varuṇa",
+  "rishi": "Madhuchhandas Vaiśvāmitra",
+  "metre": "Gāyatrī",
+  "verses": [
+    {
+      "verse": 1,
+      "devanagari": "वायवा याहि दर्शतेमे सोमा अरंकृताः । तेषां पाहि श्रुधी हवम् ॥",
+      "iast": "vāyavā yāhi darśateme somā araṃkṛtāḥ | teṣāṃ pāhi śrudhī havam ||",
+      "meaning": "O Vayu, come hither; these Soma juices are beautifully prepared. Drink of them; hear our calling."
+    },
+    {
+      "verse": 2,
+      "devanagari": "वाय उक्थेभिर्जरन्ते त्वामच्छा जरितारः । सुतसोमा अहर्विदः ॥",
+      "iast": "vāya ukthebhirjarante tvāmacchā jaritāraḥ | sutasomā aharvidaḥ ||",
+      "meaning": "O Vayu, singers glorify you with hymns, they who press the Soma, who know the days."
+    },
+    {
+      "verse": 3,
+      "devanagari": "वायो तव प्रपृञ्चती धेना जिगाति दाशुषे । उरूची सोमपीतये ॥",
+      "iast": "vāyo tava prapṛñcatī dhenā jigāti dāśuṣe | urūcī somapītaye ||",
+      "meaning": "O Vayu, your abounding stream flows to the worshipper, wide-spreading, for the drinking of the Soma."
+    },
+    {
+      "verse": 4,
+      "devanagari": "इन्द्रवायू इमे सुता उप प्रयोभिरा गतम् । इन्दवो वामुशन्ति हि ॥",
+      "iast": "indravāyū ime sutā upa prayobhirā gatam | indavo vāmuśanti hi ||",
+      "meaning": "O Indra and Vayu, these Soma juices have been pressed; come to them with your pleasures, for the drops desire you."
+    },
+    {
+      "verse": 5,
+      "devanagari": "वायविन्द्रश्च चेतथः सुतानां वाजिनीवसू । तावा यातमुप द्रवत् ॥",
+      "iast": "vāyavindrạśca cetathah sutānāṃ vājinīvasū | tāvā yātamupa dravat ||",
+      "meaning": "O Vayu and Indra, you are aware of the pressed Soma, O you who possess strength; come swiftly here."
+    },
+    {
+      "verse": 6,
+      "devanagari": "वायविन्द्रश्च सुन्वत आ यातमुप निष्कृतम् । मक्ष्वित्था धिया नरा ॥",
+      "iast": "vāyavindrạśca sunvata ā yātamupa niṣkṛtam | makṣvitthā dhiyā narā ||",
+      "meaning": "O Vayu and Indra, come to him who presses Soma, who has set the offering in order; quickly, O heroes, in your wisdom."
+    },
+    {
+      "verse": 7,
+      "devanagari": "मित्रं हुवे पूतदक्षं वरुणं च रिशादसम् । धियं घृताचीं साधन्ता ॥",
+      "iast": "mitraṃ huve pūtadakṣaṃ varuṇaṃ ca riśādasam | dhiyaṃ ghṛtācīṃ sādhantā ||",
+      "meaning": "I invoke Mitra of pure strength and Varuna who destroys the foe, who both bring to pass the rite rich in butter."
+    },
+    {
+      "verse": 8,
+      "devanagari": "ऋतेन मित्रावरुणावृतावृधावृतस्पृशा । क्रतुं बृहन्तमाशाते ॥",
+      "iast": "ṛtena mitrāvaruṇāvṛtāvṛdhāvṛtaspṛśā | kratuṃ bṛhantamāśāte ||",
+      "meaning": "Mitra and Varuna, by cosmic order (ṛta), strengthening the cosmic order, touching the cosmic order — they attain the great purpose."
+    },
+    {
+      "verse": 9,
+      "devanagari": "कवी नो मित्रावरुणा तुविजाता उरुक्षया । दक्षं दधाते अपसम् ॥",
+      "iast": "kavī no mitrāvaruṇā tuvijātā urukṣayā | dakṣaṃ dadhāte apasam ||",
+      "meaning": "Mitra and Varuna, wise, greatly born, dwelling in spaciousness — they establish for us effective power in action."
+    }
+  ]
+}

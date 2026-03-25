@@ -1,0 +1,81 @@
+{
+  "mandala": 1,
+  "sukta": 3,
+  "deity": "Aśvinau, Indra, Viśvedevāḥ, Sarasvatī",
+  "rishi": "Madhuchhandas Vaiśvāmitra",
+  "metre": "Gāyatrī",
+  "verses": [
+    {
+      "verse": 1,
+      "devanagari": "अश्विना यज्वरीरिषो द्रवत्पाणी शुभस्पती । पुरुभुजा चनस्यतम् ॥",
+      "iast": "aśvinā yajvarīriṣo dravatpāṇī śubhaspati | purubhujā canasyatam ||",
+      "meaning": "O Ashvins, of swift hands, lords of splendor, who enjoy many gifts — be pleased with the offerings of the sacrificers."
+    },
+    {
+      "verse": 2,
+      "devanagari": "अश्विना पुरुदंससा नरा शवीरया धिया । धिष्ण्या वनतं गिरः ॥",
+      "iast": "aśvinā purudaṃsasā narā śavīrayā dhiyā | dhiṣṇyā vanataṃ giraḥ ||",
+      "meaning": "O Ashvins, of many wonders, O heroes, with vigorous thought, you who are attentive — receive these hymns."
+    },
+    {
+      "verse": 3,
+      "devanagari": "दस्रा युवाकवः सुता नासत्या वृक्तबर्हिषः । आ यातं रुद्रवर्तनी ॥",
+      "iast": "dasrā yuvākavaḥ sutā nāsatyā vṛktabarhiṣaḥ | ā yātaṃ rudravarttanī ||",
+      "meaning": "O Nasatyas, wondrous ones, the Soma is pressed for you who are youthful; the sacred grass is strewn. Come, O you who travel glorious paths."
+    },
+    {
+      "verse": 4,
+      "devanagari": "इन्द्रा याहि चित्रभानो सुता इमे त्वायवः । अण्वीभिस्तना पूतासः ॥",
+      "iast": "indrā yāhi citrabhāno sutā ime tvāyavaḥ | aṇvībhistanā pūtāsaḥ ||",
+      "meaning": "O Indra of radiant splendor, come; these Soma juices, purified and clarified through the fine meshes, long for you."
+    },
+    {
+      "verse": 5,
+      "devanagari": "इन्द्रा याहि धियेषितो विप्रजूतः सुतावतः । उप ब्रह्माणि वाघतः ॥",
+      "iast": "indrā yāhi dhiyeṣito viprajūtaḥ sutāvataḥ | upa brahmāṇi vāghataḥ ||",
+      "meaning": "O Indra, impelled by devotion, sped by the inspired priest, come to the pressings; come toward the prayers of the worshippers."
+    },
+    {
+      "verse": 6,
+      "devanagari": "इन्द्रा याहि तूतुजान उप ब्रह्माणि हरिवः । सुते दधिष्व नश्चनः ॥",
+      "iast": "indrā yāhi tūtujāna upa brahmāṇi harivaḥ | sute dadhiṣva naścanaḥ ||",
+      "meaning": "Come swiftly to the prayers, O Indra, lord of the tawny steeds; make use of our Soma offerings."
+    },
+    {
+      "verse": 7,
+      "devanagari": "ओमासश्चर्षणीधृतो विश्वे देवास आ गत । दाश्वांसो दाशुषः सुतम् ॥",
+      "iast": "omāsaścarṣaṇīdhṛto viśve devāsa ā gata | dāśvāṃso dāśuṣaḥ sutam ||",
+      "meaning": "O All-Gods, protectors of mortals, come hither, you who are bestowers of gifts, to the Soma pressed by the worshipper."
+    },
+    {
+      "verse": 8,
+      "devanagari": "विश्वे देवासो अप्तुरः सुतमा गन्त तूर्णयः । उसृव्यं सोमं पिबत ॥",
+      "iast": "viśve devāso aptukaḥ sutamā ganta tūrṇayaḥ | usṛvyaṃ somaṃ pibata ||",
+      "meaning": "O All-Gods, swift in action, come quickly to the pressed Soma; drink the Soma worthy of your coming at dawn."
+    },
+    {
+      "verse": 9,
+      "devanagari": "विश्वे देवासो महो मे वोचेयुरुपमो नः । ग्रावाण इन्द्रवायवः ॥",
+      "iast": "viśve devāso maho me voceyurupamo naḥ | grāvāṇa indravāyavaḥ ||",
+      "meaning": "May the All-Gods speak for us of great glory; may Indra and Vayu, greatest among us, hear the pressing stones."
+    },
+    {
+      "verse": 10,
+      "devanagari": "पावका नः सरस्वती वाजेभिर्वाजिनीवती । यज्ञं वष्टु धियावसुः ॥",
+      "iast": "pāvakā naḥ sarasvatī vājebhirvājinīvatī | yajñaṃ vaṣṭu dhiyāvasuḥ ||",
+      "meaning": "May Sarasvati, who purifies, rich in nourishment, wealthy in offerings, who is rich in thought — desire our sacrifice."
+    },
+    {
+      "verse": 11,
+      "devanagari": "चोदयित्री सूनृतानां चेतन्ती सुमतीनाम् । यज्ञं दधे सरस्वती ॥",
+      "iast": "codayitrī sūnṛtānāṃ cetantī sumatīnām | yajñaṃ dadhe sarasvatī ||",
+      "meaning": "Sarasvati, the impeller of truthful speech, the awakener of noble thoughts — she upholds the sacrifice."
+    },
+    {
+      "verse": 12,
+      "devanagari": "महो अर्णः सरस्वती प्र चेतयति केतुना । धियो विश्वा वि राजति ॥",
+      "iast": "maho arṇaḥ sarasvatī pra cetayati ketunā | dhiyo viśvā vi rājati ||",
+      "meaning": "With her banner, Sarasvati illuminates the great flood of insight. She rules over all thoughts and wisdom."
+    }
+  ]
+}

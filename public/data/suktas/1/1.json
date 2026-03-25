@@ -1,0 +1,63 @@
+{
+  "mandala": 1,
+  "sukta": 1,
+  "deity": "Agni",
+  "rishi": "Madhuchhandas Vaiśvāmitra",
+  "metre": "Gāyatrī",
+  "verses": [
+    {
+      "verse": 1,
+      "devanagari": "अग्निमीळे पुरोहितं यज्ञस्य देवमृत्विजम् । होतारं रत्नधातमम् ॥",
+      "iast": "agnimīḷe purohitaṃ yajñasya devamṛtvijam | hotāraṃ ratnadhātamam ||",
+      "meaning": "I praise Agni, the household priest, the divine minister of the sacrifice, the invoker, the greatest bestower of treasure."
+    },
+    {
+      "verse": 2,
+      "devanagari": "अग्निः पूर्वेभिरृषिभिरीड्यो नूतनैरुत । स देवाँ एह वक्षति ॥",
+      "iast": "agniḥ pūrvebhirṛṣibhirīḍyo nūtanairuta | sa devām̐ eha vakṣati ||",
+      "meaning": "Agni, worthy to be praised by the ancient sages and by those of the present day — may he bring the gods here."
+    },
+    {
+      "verse": 3,
+      "devanagari": "अग्निना रयिमश्नवत् पोषमेव दिवेदिवे । यशसं वीरवत्तमम् ॥",
+      "iast": "agninā rayimaśnavat poṣameva divedive | yaśasaṃ vīravattamam ||",
+      "meaning": "Through Agni one may attain wealth and prosperity day by day, glorious and most abounding in heroic sons."
+    },
+    {
+      "verse": 4,
+      "devanagari": "अग्ने यं यज्ञमध्वरं विश्वतः परिभूरसि । स इद्देवेषु गच्छति ॥",
+      "iast": "agne yaṃ yajñamadhvaraṃ viśvataḥ paribhūrasi | sa iddeveṣu gacchati ||",
+      "meaning": "O Agni, the sacrifice and worship that you encompass on every side — that indeed goes to the gods."
+    },
+    {
+      "verse": 5,
+      "devanagari": "अग्निर्होता कविक्रतुः सत्यश्चित्रश्रवस्तमः । देवो देवेभिरा गमत् ॥",
+      "iast": "agnirhotā kavikratuḥ satyaścitraśravastamah | devo devebhirā gamat ||",
+      "meaning": "Agni, the invoker, wise in purpose, true, most renowned — a god, come among the gods."
+    },
+    {
+      "verse": 6,
+      "devanagari": "यदङ्ग दाशुषे त्वमग्ने भद्रं करिष्यसि । तवेत्तत् सत्यमङ्गिरः ॥",
+      "iast": "yadaṅga dāśuṣe tvamagne bhadraṃ kariṣyasi | tavettatsatyamaṅgiraḥ ||",
+      "meaning": "Whatever good you will do for the worshipper, O Agni — that is your truth, O Angiras."
+    },
+    {
+      "verse": 7,
+      "devanagari": "उप त्वाग्ने दिवेदिवे दोषावस्तर्धिया वयम् । नमो भरन्त एमसि ॥",
+      "iast": "upa tvāgne divedive doṣāvastardhiyā vayam | namo bharanta emasi ||",
+      "meaning": "To you, O Agni, we come day by day at dusk and dawn, bringing homage with our thought."
+    },
+    {
+      "verse": 8,
+      "devanagari": "राजन्तमध्वराणां गोपामृतस्य दीदिविम् । वर्धमानं स्वे दमे ॥",
+      "iast": "rājantamadhvarāṇāṃ gopāmṛtasya dīdivim | vardhamānaṃ sve dame ||",
+      "meaning": "You who are king of the sacrifices, guardian of cosmic order (ṛta), blazing and increasing in your own home."
+    },
+    {
+      "verse": 9,
+      "devanagari": "स नः पितेव सूनवे ऽग्ने सूपायनो भव । सचस्वा नः स्वस्तये ॥",
+      "iast": "sa naḥ piteva sūnave 'gne sūpāyano bhava | sacasvā naḥ svastaye ||",
+      "meaning": "Be easy of access to us as a father to his son, O Agni. Stay with us for our welfare."
+    }
+  ]
+}

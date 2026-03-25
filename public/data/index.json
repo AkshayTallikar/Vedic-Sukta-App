@@ -1,0 +1,74 @@
+{
+  "mandalas": [
+    {
+      "id": 1,
+      "name": "Mandala I",
+      "suktaCount": 191,
+      "verseCount": 2006,
+      "description": "The largest mandala, compiled by various seers of the Bharata clan and others"
+    },
+    {
+      "id": 2,
+      "name": "Mandala II",
+      "suktaCount": 43,
+      "verseCount": 429,
+      "description": "Family book attributed to the Gṛtsamada family"
+    },
+    {
+      "id": 3,
+      "name": "Mandala III",
+      "suktaCount": 62,
+      "verseCount": 617,
+      "description": "Family book attributed to the Viśvāmitra family; contains the Gāyatrī mantra"
+    },
+    {
+      "id": 4,
+      "name": "Mandala IV",
+      "suktaCount": 58,
+      "verseCount": 589,
+      "description": "Family book attributed to the Vāmadeva family"
+    },
+    {
+      "id": 5,
+      "name": "Mandala V",
+      "suktaCount": 87,
+      "verseCount": 727,
+      "description": "Family book attributed to the Atri family"
+    },
+    {
+      "id": 6,
+      "name": "Mandala VI",
+      "suktaCount": 75,
+      "verseCount": 765,
+      "description": "Family book attributed to the Bharadvāja family"
+    },
+    {
+      "id": 7,
+      "name": "Mandala VII",
+      "suktaCount": 104,
+      "verseCount": 841,
+      "description": "Family book attributed to the Vasiṣṭha family"
+    },
+    {
+      "id": 8,
+      "name": "Mandala VIII",
+      "suktaCount": 103,
+      "verseCount": 1716,
+      "description": "Attributed to the Kaṇva family; includes the Vālakhilya hymns"
+    },
+    {
+      "id": 9,
+      "name": "Mandala IX",
+      "suktaCount": 114,
+      "verseCount": 1108,
+      "description": "Entirely dedicated to Soma Pavamāna (the purification of Soma)"
+    },
+    {
+      "id": 10,
+      "name": "Mandala X",
+      "suktaCount": 191,
+      "verseCount": 1754,
+      "description": "The latest mandala, containing the Puruṣa Sūkta, Nāsadīya Sūkta, and Vivāha Sūkta"
+    }
+  ]
+}
